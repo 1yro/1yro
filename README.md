@@ -40,6 +40,7 @@ Je m'intéresse surtout aux systèmes, aux réseaux, et à la façon de les prot
 </p>
 
 **Réseau et sécurité :** VLAN · DNS · DHCP · pare-feu · Cisco Packet Tracer · monitoring · Keycloak · MFA · Nmap · Wireshark · Burp Suite · Metasploit
+
 **Virtualisation :** Proxmox · VMware · VirtualBox · UTM
 
 ### Activité
@@ -47,10 +48,6 @@ Je m'intéresse surtout aux systèmes, aux réseaux, et à la façon de les prot
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=1yro&show_icons=true&hide_border=true&bg_color=FBFBF8&title_color=2B3FE8&icon_color=FF5A36&text_color=121318&ring_color=2B3FE8&locale=fr" height="165" alt="Statistiques GitHub"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=1yro&layout=compact&hide_border=true&bg_color=FBFBF8&title_color=2B3FE8&text_color=121318&locale=fr" height="165" alt="Langages les plus utilisés"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=1yro&bg_color=FBFBF8&color=121318&line=2B3FE8&point=FF5A36&area=true&area_color=2B3FE8&hide_border=true" width="100%" alt="Graphique d'activité"/>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:FF5A36,100:2B3FE8&section=footer" width="100%" alt=""/>
