@@ -1,8 +1,8 @@
-<!-- Bannière animée (banner.svg dans ce dépôt) -->
-<img src="./banner.svg" width="100%" alt="yro, cybersécurité, systèmes et réseaux"/>
+<!-- Animated banner (banner.svg in this repo) -->
+<img src="./banner.svg" width="100%" alt="yro, cybersecurity, systems and networks"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Archivo&weight=700&size=22&duration=2800&pause=900&color=7D8BFF&center=true&vCenter=true&width=620&lines=Tout+est+connect%C3%A9.;Toujours+%C3%A0+l'%C3%A9coute+du+r%C3%A9seau.;Z%C3%A9ro+confiance%2C+cent+pour+cent+motiv%C3%A9." alt="Tout est connecté. Toujours à l'écoute du réseau. Zéro confiance, cent pour cent motivé."/>
+  <img src="https://readme-typing-svg.demolab.com?font=Archivo&weight=700&size=22&duration=2800&pause=900&color=7D8BFF&center=true&vCenter=true&width=620&lines=Everything+is+connected.;Always+listening+to+the+network.;Zero+trust%2C+full+commitment." alt="Everything is connected. Always listening to the network. Zero trust, full commitment."/>
 </p>
 
 <p align="center">
@@ -11,18 +11,18 @@
 
 ---
 
-### Qui je suis
+### About me
 
-Étudiant en cybersécurité. J'aime comprendre comment marchent les systèmes et les réseaux, et trouver comment les protéger.
+Cybersecurity student. I like understanding how systems and networks work, and figuring out how to protect them.
 
-### En ce moment
+### Currently working on
 
-- **Authentification adaptative** avec Keycloak : MFA, SSO et règles de risque
-- **Mini-SIEM** en Python : analyse de logs d'authentification et règles de détection
-- **Home lab** sous Proxmox : Active Directory, DNS, DHCP, VLAN
-- Des labs sur **TryHackMe**
+- **Adaptive authentication** with Keycloak: MFA, SSO and risk-based rules
+- **Mini-SIEM** in Python: parsing login logs and writing detection rules
+- **Home lab** on Proxmox: Active Directory, DNS, DHCP, VLANs
+- Labs on **TryHackMe**
 
-### Outils
+### Tools
 
 <p>
   <img src="https://skillicons.dev/icons?i=linux,windows&theme=dark" alt="Linux, Windows"/><img src="./apple.svg" alt="macOS"/><img src="https://skillicons.dev/icons?i=ubuntu,debian,raspberrypi&theme=dark" alt="Ubuntu, Debian, Raspberry Pi"/>
@@ -34,6 +34,14 @@
   <img src="https://skillicons.dev/icons?i=java,js,html,css,symfony,lua&theme=dark" alt="Java, JavaScript, HTML, CSS, Symfony, Lua"/>
 </p>
 
-**Réseau et sécurité :** VLAN · DNS · DHCP · pare-feu · Cisco Packet Tracer · monitoring · Keycloak · MFA · Nmap · Wireshark · Burp Suite · Metasploit
+**Networking and security:** VLAN · DNS · DHCP · firewall · Cisco Packet Tracer · monitoring · Keycloak · MFA · Nmap · Wireshark · Burp Suite · Metasploit
 
-**Virtualisation :** Proxmox · VMware · VirtualBox · UTM
+**Virtualization:** Proxmox · VMware · VirtualBox · UTM
+
+### Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/1yro/1yro/output/snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/1yro/1yro/output/snake-light.svg"/>
+  <img src="https://raw.githubusercontent.com/1yro/1yro/output/snake-dark.svg" width="100%" alt="A snake eating my contribution graph"/>
+</picture>
