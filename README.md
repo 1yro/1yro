@@ -25,7 +25,7 @@
 ### Outils
 
 <p>
-  <img src="https://skillicons.dev/icons?i=linux,windows,apple,ubuntu,debian,raspberrypi&theme=dark" alt="Linux, Windows, macOS, Ubuntu, Debian, Raspberry Pi"/>
+  <img src="https://skillicons.dev/icons?i=linux,windows&theme=dark" alt="Linux, Windows"/><img src="./apple.svg" alt="macOS"/><img src="https://skillicons.dev/icons?i=ubuntu,debian,raspberrypi&theme=dark" alt="Ubuntu, Debian, Raspberry Pi"/>
 </p>
 <p>
   <img src="https://skillicons.dev/icons?i=python,powershell,bash,git,github,githubactions,docker&theme=dark" alt="Python, PowerShell, Bash, Git, GitHub, GitHub Actions, Docker"/>
