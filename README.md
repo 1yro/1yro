@@ -1,5 +1,5 @@
-<!-- En-tête aux couleurs du portfolio -->
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:2B3FE8,100:FF5A36&text=yro&fontColor=FBFBF8&fontSize=60&fontAlignY=38&desc=Cybers%C3%A9curit%C3%A9%20%C2%B7%20syst%C3%A8mes%20et%20r%C3%A9seaux&descAlignY=58&descSize=18" width="100%" alt="yro, cybersécurité, systèmes et réseaux"/>
+<!-- Bannière animée (banner.svg dans ce dépôt) -->
+<img src="./banner.svg" width="100%" alt="yro, cybersécurité, systèmes et réseaux"/>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Archivo&weight=700&size=22&duration=2800&pause=900&color=7D8BFF&center=true&vCenter=true&width=620&lines=Tout+est+connect%C3%A9.;Toujours+%C3%A0+l'%C3%A9coute+du+r%C3%A9seau.;Je+cherche+la+faille...+pour+la+combler.;Z%C3%A9ro+confiance%2C+cent+pour+cent+motiv%C3%A9." alt="Tout est connecté. Toujours à l'écoute du réseau. Je cherche la faille... pour la combler. Zéro confiance, cent pour cent motivé."/>
@@ -40,5 +40,3 @@ Je m'intéresse surtout aux systèmes, aux réseaux, et à la façon de les prot
 **Réseau et sécurité :** VLAN · DNS · DHCP · pare-feu · Cisco Packet Tracer · monitoring · Keycloak · MFA · Nmap · Wireshark · Burp Suite · Metasploit
 
 **Virtualisation :** Proxmox · VMware · VirtualBox · UTM
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:FF5A36,100:2B3FE8&section=footer" width="100%" alt=""/>
